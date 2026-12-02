@@ -21,7 +21,6 @@ EXPECTED_STATE_TENSORS = 80
 CHECKPOINTS = {
     "rac_lsui_test400.pth": 0.30,
     "rac_uieb_test90.pth": 0.70,
-    "rac_random_init_seed20260627.pth": 0.30,
 }
 
 

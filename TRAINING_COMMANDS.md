@@ -3,6 +3,10 @@
 `DATA_ROOT` follows the canonical layout in `README.md`. Public images are not
 included in this archive. All selection lists and schedules are included.
 
+The random-initialization checkpoint used below is intentionally not distributed
+with the public release. The public checkpoint assets target reproduction of the
+reported test scores; the commands remain for protocol transparency.
+
 ## LSUI
 
 ```bash

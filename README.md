@@ -9,7 +9,7 @@ This archive accompanies the anonymous AAAI-27 submission **"Enhance What You Ca
   distributed through GitHub Releases.
 - `scripts/infer_rac.py`: one-output-per-input inference; the reported final calibration is enabled by default.
 - `scripts/smoke_test.py`: safe loading, strict state matching, parameter-count,
-  and finite-forward checks for the three primary checkpoints.
+  and finite-forward checks for the two primary result checkpoints.
 - `scripts/build_release_zip.py`: deterministic ZIP builder using POSIX member
   names.
 - `evaluation/evaluate_rac.py`: PSNR, SSIM, LPIPS, UCIQE, and UIQM evaluation.
@@ -41,18 +41,11 @@ Required for the headline results and smoke test:
 checkpoints/
   rac_lsui_test400.pth
   rac_uieb_test90.pth
-  rac_random_init_seed20260627.pth
 ```
 
-Optional assets for the independent-seed tables:
-
-```text
-checkpoints/
-  rac_lsui_seed2026112501.pth
-  rac_lsui_seed2026112502.pth
-  rac_uieb_seed20261030.pth
-  rac_uieb_seed20261031.pth
-```
+Independent-seed trained checkpoints and the random-initialization checkpoint
+are not distributed in this release. Their aggregate results remain available
+under `results/seed_stability/`.
 
 ## Environment and smoke test
 
@@ -67,7 +60,7 @@ python -m pip install -r requirements_minimal.txt
 python scripts/smoke_test.py
 ```
 
-After downloading the three primary checkpoint assets into `checkpoints/`,
+After downloading the two primary checkpoint assets into `checkpoints/`,
 the smoke test deserializes them with
 `torch.load(..., weights_only=True)`, strictly loads every state dictionary, and
 verifies 3,865,908 parameters, 80 state tensors, and a finite forward pass.
