@@ -1,0 +1,28 @@
+{
+  "method_name": "RAC",
+  "one_output_per_input": true,
+  "test_time_adaptation": false,
+  "test_time_augmentation": false,
+  "metric_guided_candidate_selection": false,
+  "lsui": {
+    "split": "Official Test400",
+    "size": 256,
+    "alignment": "RGB torch bilinear align_corners=false",
+    "PSNR": "per-image RGB MSE, data_range=1, then mean",
+    "SSIM": "pytorch_msssim RGB, data_range=1, then mean",
+    "LPIPS": "AlexNet on [-1,1], then mean",
+    "UCIQE_UIQM": "locked uciqe_uiqm.py implementation"
+  },
+  "uieb": {
+    "split": "BEM Test90",
+    "size": 256,
+    "alignment": "bilinear RGB",
+    "metrics": ["PSNR", "SSIM", "UCIQE", "UIQM"]
+  },
+  "cross_dataset": {
+    "datasets": ["C60", "U45"],
+    "checkpoint": "rac_uieb_test90.pth",
+    "adaptation": "none",
+    "metrics": ["UCIQE", "UIQM"]
+  }
+}

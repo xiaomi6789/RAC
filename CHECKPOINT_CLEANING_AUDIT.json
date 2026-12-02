@@ -1,0 +1,2588 @@
+{
+  "format": "RAC metadata-minimal checkpoint conversion audit",
+  "checkpoint_schema": [
+    "state_dict",
+    "architecture"
+  ],
+  "architecture_fields": [
+    "width",
+    "residual_scale",
+    "tail_local_router_scale",
+    "degradation_controller_scale",
+    "degradation_gate_scale",
+    "degradation_gain_scale",
+    "degradation_bias_scale",
+    "degradation_sat_scale",
+    "local_chroma_scale",
+    "local_chroma_edge_suppress",
+    "raw_fallback_scale",
+    "raw_fallback_delta_scale",
+    "raw_fallback_tail_scale",
+    "raw_fallback_edge_scale",
+    "raw_global_fallback_scale"
+  ],
+  "comparison": "Exact state key order, shape, dtype, torch.equal value, and SHA-256 over dtype/shape/raw contiguous tensor bytes.",
+  "all_checkpoints_identical": true,
+  "checkpoints": [
+    {
+      "checkpoint": "rac_lsui_test400.pth",
+      "source_file_sha256": "dbae120623b81e0b7917ff92d81b1cf024e9d3d63875dbefa9eb976fb63d1e3c",
+      "clean_file_sha256": "0751d90bc2f3a828377f4244cbcb6c74227e634b6ccbcd9ad5fb7838545e6159",
+      "source_bytes": 15500083,
+      "clean_bytes": 15489081,
+      "source_top_level_fields": [
+        "args",
+        "base_args",
+        "best_summary",
+        "model",
+        "model_kind",
+        "note",
+        "params",
+        "refiner_args",
+        "train_args",
+        "trainable_params"
+      ],
+      "clean_top_level_fields": [
+        "architecture",
+        "state_dict"
+      ],
+      "removed_top_level_fields": [
+        "args",
+        "base_args",
+        "best_summary",
+        "model",
+        "model_kind",
+        "note",
+        "params",
+        "refiner_args",
+        "train_args",
+        "trainable_params"
+      ],
+      "architecture": {
+        "width": 64,
+        "residual_scale": 0.3,
+        "tail_local_router_scale": 0.45,
+        "degradation_controller_scale": 0.1,
+        "degradation_gate_scale": 0.2,
+        "degradation_gain_scale": 0.1,
+        "degradation_bias_scale": 0.04,
+        "degradation_sat_scale": 0.12,
+        "local_chroma_scale": 0.12,
+        "local_chroma_edge_suppress": 0.8,
+        "raw_fallback_scale": 0.45,
+        "raw_fallback_delta_scale": 1.0,
+        "raw_fallback_tail_scale": 0.35,
+        "raw_fallback_edge_scale": 0.2,
+        "raw_global_fallback_scale": 0.35
+      },
+      "state_tensor_count": 80,
+      "all_keys_shapes_dtypes_and_tensor_hashes_identical": true,
+      "tensors": [
+        {
+          "key": "enc1.net.0.weight",
+          "shape": [
+            64,
+            15,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "9bb25b44392e498a6e733439f1dd928b1c2a82e4f0c283d9104f93ffbd2b48b2",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "a6af9efb38b52e660e4d1abf472b56d6d276769fc0e8bf5c040d865d9d106dab",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.1.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "850734b81e7c6e9b103f39432bf03e9f274cfd0098e6d22d9da4f68f861bd4a5",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.1.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "9f096915d0d71d9bd94edc561b390f057ddb572c4de3d7244ac2ab0397529cc8",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.3.weight",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "216ce12d64cab25cb32ac9b452dc5ab7a3292ce41aebf5448ab40f8890b41420",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.3.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c53f3c779f7d96b38ebb45b1bb503d09ed2df244e29b4cf7dcf63f07ec38b11e",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.4.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "d3ddcaceb3129cdfb674bdd2aaa04369ecc439225dfd8f05d54f0c43c49edb4c",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.4.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "5f336552b0cbabd396daa4559dda8d69a76d9c610252975645fdc85ef1862ad7",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.0.weight",
+          "shape": [
+            128,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "6b46826a2f556442bd31f320a9e9c939a0af7db7b3a5dfed6a8801d478e0568b",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.0.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "2dec44f226877b3f8c57d65358a34a6d374f2949e0790c815508b9a838b788bd",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.1.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "00a4215874fd4c470bddb4124f4c06f981e3254b6eb103949a89be729c05140f",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.1.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "882ef0038ee8b625abd0b8cf73008a6f9e917c826a513bb78c13aaa0e2f733b6",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.3.weight",
+          "shape": [
+            128,
+            128,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "219d0879bc02d04e6de2c3516888f923beefb84df967c48c00b91908504a9a8b",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.3.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "4a7602f8b0e4474fa86e379de526717d1b9e927732214c9425ed6a2475c436b1",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.4.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8eeff884948ce93e4122fe41ffb40373c3e76871bb2eba653846be8ba0e7b380",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.4.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "632630590be81459838a4778f53b1a50ed459ad4557bb266f8b19b3c8526aa04",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.0.weight",
+          "shape": [
+            256,
+            128,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "d6f50c386a351dc1a7a29a70d1bfcd68673d7b38f8e87b0414ac8c825bcb50f0",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.0.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "2ad8866086b2c6b9e574c57af8cbc31b602a06cb6246d1cf2a9e07fa980ac717",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.1.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "cb8a486f5e8a43ade650246f0aa30aa7eee04fab83264e3a6d32447721b69ae6",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8f1260b2f314a55ebb0763cd1c8a6057bc5955f47276b6e824971ddd79a14e30",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.3.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "5c8c146ec8523a6242a570d1e85dc98170ccdeab6bb1398b4e1f7762511407f3",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.3.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e01b373f56452185216b29c42e494057f35d203882de712ff62f81a4fbd53f3c",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.4.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "3a5483ebe12de08b5db491d2d8a2d9bcccf2c0754acae91d3fddd80f9194cbdc",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.4.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e7354d8d98addfc96c2ead58338f3dfee78f61d93f520108f562dfc2de4b800e",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.0.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "ec220d946e1c121af7d264da79f0df7b9d4828a4032b6ac2059b1df01db65eed",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.0.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e2604ea4ba84dc38cd9cd1b80e1d5096f7d05b8816040b9ab8db6f3263c666b0",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.1.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "7f23574bf9ab48f641e5bfdde2d0fea262d1aa797e1770f1776ce600dcc97465",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "72117a20b5dd98748d74e4a9b3812fd480302fc87cd66032258524452dd0a05f",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.3.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "632ec604f7d549a010bcf6a9af2a467f6fbb324ce1060a781a1937194d86693c",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.3.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "335c513bfd2ecf20619965728f46c39d664b6ab61f8b552dc4a6914d43a73e09",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.4.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "6f9d1a8258a13da679b68e08eb0b3d914bf89577146114c76c75ca5f469cff3f",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.4.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e1c79fb2e1d079170655d1d797748d2ccdae8506c8674df2c4c4375649ed310c",
+          "identical": true
+        },
+        {
+          "key": "mid.1.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b7099e23b2332a922d40e0fb21159a2bc0f87a07a09644c51ae01b6d1dd7a419",
+          "identical": true
+        },
+        {
+          "key": "mid.1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e819ece995593fcdce3c142b8f55b280824950ba37170c15572a0aacc48b3341",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.0.weight",
+          "shape": [
+            128,
+            384,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "977ad953d1d517564421e8a50c743ea4c8729dbf5d7aa4cd27053796aff15552",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.0.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "97f8365704800a4b899d8ffba71a636125ca66baff86820f46ce249eae2d2e71",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.1.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "edd8ac0cf05e6b4cfa251fd8877498c73a0f0d86ebf5359fb0e9355d904b9adf",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.1.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "1cc8dd0359aa01166f7590fa6918900946fcd19f6fb2668d754524880f27613f",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.3.weight",
+          "shape": [
+            128,
+            128,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "a0984c65774ba0ada622f70818ab15a1d68cb06193f48eb7076059c665c28e1c",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.3.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "96db8ed3f1d832e1967a22a364a197a1b25b1071ef74f872468328e5754e2596",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.4.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e53f6a2de33ad5635b74384bd17e3263ae2733cfc2d554ca22fca7d1684292a1",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.4.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "20d1cb8f7b32089b468b423d8ba98ccc4a08c1f16884a5ebb20015b9c513be82",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.0.weight",
+          "shape": [
+            64,
+            192,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "ab09dde5c9f1d87401128813da41398254bc4747f77e80147d3a1a2394f2e889",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "cfe5215d0ae5b3d7aa8e6188442ef3bc6a80abf0cd620c33c57755ba5efb75db",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.1.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "9f81dd291cbe0e1b93ca3fe549042059f4e61d75d4576bb8fe8024be666e325b",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.1.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b301485a07aec050b744a5f088d8ddc439033dd7bb8435a29cc418117fd2df8d",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.3.weight",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "620b497fc10411e75c236f5004627a5b3eaaeff794031fd6129b3962014300bd",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.3.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "72d64125ad88ff9d48f2b1f36847b3c1c46ced2935906a93eecd8e895beac568",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.4.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e995bc1d4a83333f33f7d089825185e5286a01008ed36839c508a5262d04b0d6",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.4.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "aa456f0b62ed966140707f7a05d4c939c75af6863903d7f239e53e9f954a0778",
+          "identical": true
+        },
+        {
+          "key": "out.weight",
+          "shape": [
+            3,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "f18297e12f6cbf17a66aa73942b8790dec2cae932158108589f10be269aa9c58",
+          "identical": true
+        },
+        {
+          "key": "out.bias",
+          "shape": [
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "ee2ed433b82da73a06e55a4808e0f1ee9e21c16cc6b136853a847a6b0b3be640",
+          "identical": true
+        },
+        {
+          "key": "gate.weight",
+          "shape": [
+            1,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e5d65fa955bd5cf89c2f3c3aba18925766acca88e5fe0224db895294058c4721",
+          "identical": true
+        },
+        {
+          "key": "gate.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "845080d5b97b587c19b6e594448a2d461013a847f566621b915632be281159af",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.0.weight",
+          "shape": [
+            64,
+            68,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e71dc28b95b57963903fcb11a3fc8d37e4492d73d8fdbbcca966d19adf5716d8",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "4c084c0e4842d556f0f1cfffa904de9ff4b8abffc97e320437945fbda5c216fd",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.2.weight",
+          "shape": [
+            1,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "3871a9bc0b8dcf10ddc74ed46ffb8caa6d5c1ac2441616b368da035d2962096c",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.2.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "0b4ce658eccc7127b2ef2ebf703287f329395f1e3bbce1f432e63ba9729d3e6e",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.0.weight",
+          "shape": [
+            64,
+            76,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "379de4b14496d9f0a51ad17c571059e399feb3df2b3bcdadf218120b7886656f",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e2485980c9221f5387c75f6e0063b1e171428b5b7d6a35dffc7a47bfa638530c",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.2.weight",
+          "shape": [
+            2,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "836d23876f1cb17288ef6f01c1b4521e5da9a261571292ebcf988ac42f94c39c",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.2.bias",
+          "shape": [
+            2
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "3d91e4ad605bab3dce256cedbaa1a096fc98602d07ddc5afb2f8d15fca1b6e75",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.0.weight",
+          "shape": [
+            64,
+            81,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "3b5cfbc3dd7080d5ac799acdb15ba9de4b98134b1d735922a0270981c91cf039",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8f383aee4e1bb8b2ca76a24a654d4ce46f26a2ca67e1360d95cf8194495d204a",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.2.weight",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "87e4feb6bfe379bc694c339ee9b14001d4f590011220a3bba1cf117aa2ba9c5e",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.2.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "756f9fde295a274adc8be484aeb3a1788ca504d6a831fc222697a311100b1cb1",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.4.weight",
+          "shape": [
+            1,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "47c723c14216062a101a72ed33cf0000f5bfbe6e992c59c2cb0227ed13c0e677",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.4.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "a91caa77e971b33692e5e25a05fbe6a949c9bfdbcf023934886f806dd3a001b8",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.0.weight",
+          "shape": [
+            64,
+            75
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "625cb8c2f9a9c76363d8982067b0029f9b9cbe30f1c676b3ff001bb93e554323",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8312ced5096e96f46c86ee051fe75b826c91c47176305e20045507003e034133",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.2.weight",
+          "shape": [
+            1,
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "2694dfbfe149006bb523b95c31f7d0ca6de65c620cc494d17cc8be20ffba40e4",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.2.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "576e76c32c48773102b45fa64039acad2af93a9dc6e00d251796069701b7ab5b",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.0.weight",
+          "shape": [
+            32,
+            78,
+            1,
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "2df46ba2da21b438b223a8c42cdb6721e6078d8bc0109bf5ea8bc9b910c55f5d",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.0.bias",
+          "shape": [
+            32
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b3e094c595d9a9216c4396dcd4279ce7ac1c599b259f0eedaa39868e6d3f2e6f",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.2.weight",
+          "shape": [
+            7,
+            32,
+            1,
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "04515d952b5a86ada5e368b3c22d141d2c1dfda785cbad86977d7d8cb5882fa7",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.2.bias",
+          "shape": [
+            7
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "976b0970ac8a8960bf3d4fbad79a44868a913486d06dbd298df5c2dd822167ac",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.0.weight",
+          "shape": [
+            32,
+            76,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b8633238a2c4aa80edea083228e9657e65ff70c9bd670e6681006baf6578ef45",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.0.bias",
+          "shape": [
+            32
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "1a75a3b043c983a4d2fafddc8a2b19883eba15246d42146d7087239a511039f5",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.2.weight",
+          "shape": [
+            4,
+            32,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "21618c16ca89feaa872c2165e6dd8fb3261bfbaa05f39305037c747e8a6e1236",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.2.bias",
+          "shape": [
+            4
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "9135b0f015e9569ea2e227ca94f8ca8efe5e4c8cb64cb8dba6e9d533877301e9",
+          "identical": true
+        }
+      ]
+    },
+    {
+      "checkpoint": "rac_uieb_test90.pth",
+      "source_file_sha256": "7beb48ee0dda7bfc08fa9bf801e4d63951c5637fd2c034cbc492aa01931f8e43",
+      "clean_file_sha256": "5a4b8ed8171aedc6187a2e4932054507b051e953a04377e779f16894df05352e",
+      "source_bytes": 15499699,
+      "clean_bytes": 15488995,
+      "source_top_level_fields": [
+        "arch_args",
+        "args",
+        "epoch",
+        "model",
+        "model_kind",
+        "params",
+        "train_args",
+        "val_summary"
+      ],
+      "clean_top_level_fields": [
+        "architecture",
+        "state_dict"
+      ],
+      "removed_top_level_fields": [
+        "arch_args",
+        "args",
+        "epoch",
+        "model",
+        "model_kind",
+        "params",
+        "train_args",
+        "val_summary"
+      ],
+      "architecture": {
+        "width": 64,
+        "residual_scale": 0.7,
+        "tail_local_router_scale": 0.45,
+        "degradation_controller_scale": 0.1,
+        "degradation_gate_scale": 0.2,
+        "degradation_gain_scale": 0.1,
+        "degradation_bias_scale": 0.04,
+        "degradation_sat_scale": 0.12,
+        "local_chroma_scale": 0.12,
+        "local_chroma_edge_suppress": 0.8,
+        "raw_fallback_scale": 0.45,
+        "raw_fallback_delta_scale": 1.0,
+        "raw_fallback_tail_scale": 0.35,
+        "raw_fallback_edge_scale": 0.2,
+        "raw_global_fallback_scale": 0.35
+      },
+      "state_tensor_count": 80,
+      "all_keys_shapes_dtypes_and_tensor_hashes_identical": true,
+      "tensors": [
+        {
+          "key": "enc1.net.0.weight",
+          "shape": [
+            64,
+            15,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "281ca196e9881b714badb7c82b6aa19e2582294c5fb8eebfd0f6c6afcb39e4be",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e7b885275ff8484f5287bc330d3d3f6969b322d81c5bcfc6a73c9ecfa62770cb",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.1.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "49694f52cdd41aff4b00c95f54e8671fec5c7ede28cb8f72cb040b6d053c0076",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.1.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e8c2a81b51e1844155a391cb409348c1c13d6a2fd44080e68f235c9f897dbf7c",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.3.weight",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "737faf56f262f77297dcb5c166e4c1682df5c94a4cfe44ba0563d63e5fba57a0",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.3.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "7f68a7ff8c5891e1f8424c50826659b2131439207fa19b3e5735b0da78515e5d",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.4.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "3f60e8c5684950f03654038c0a22c9a45b20f9fcebaa33474ae938ed1dc66798",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.4.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "1d08095f760ecefbc10a9c520f55c8d8093745a3e1196b0575c2fcad3d4522c6",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.0.weight",
+          "shape": [
+            128,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "0d8a77ed5ec9c00f1c177a7ee54e7730f42313cdb619e693739932f1e335e2c6",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.0.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "1d9c58da371f7d08c19db6ee8e855acfaf7f658894286eb3aacb9223a167f610",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.1.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "0230117eec37636c9723811b02f7710013f0b3c1ac3d0891fc1ef78138511e15",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.1.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b55764710b8aab59de82fe3cc764272b74cf3ae42ec954e83b39c2524ad685d3",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.3.weight",
+          "shape": [
+            128,
+            128,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "7b5e6acbb3844f129bf8e55abdeb0add804a7274f9b2d1e2de8d8d082d1b8899",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.3.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "9237b5377cd472ec4d435758ddc3958296f6207f455cfcb715a61f8171f2c14a",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.4.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b404dbba8bae9c0259b4542f96ab2dd12616ba7eeb363a1792f95e46e7b678bf",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.4.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "a5aaad508c266484262f29d47e7d7598aa458b23fcdde895588034b795b3e421",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.0.weight",
+          "shape": [
+            256,
+            128,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "48474789d730b89b801a4feed1fc437d163b4c9746ec87155d87b17bd5620873",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.0.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "49cd6bfbc2c186ac27c6f56c7ce7447492520b58d27e33cf8c4de6031e5a8eb3",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.1.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "dd6bccd529210dacc49cd59bd9bd34a240aca162170f09d78dfe5fe4d65c0df7",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "a0c6e583993c5773f4e504e3d2b2b870b0b148bba8ff5ffb3533e882d743c37c",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.3.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "7532a71f25a4934a27d863aade6902ef91383d0e295614f035662beced6a1481",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.3.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "44505d9a845f8522ed6e96c748d36b3841dc5b79e4d8727fb371aec165b7b331",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.4.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "1fdc99f51085964fdd1e49868b6fd0045eeadc8664acee886f64cee393dbb283",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.4.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "7d88f572888fd453f196b3a80af0da3c8cb9fe1dfa847778a571cdb30afe3a23",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.0.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "7d7c2c9308b20c3278316497634b33434f0d3303bba91a58420e0e2fb8cc6939",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.0.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "53862775f3ab00469b0aa5e22a455fb31e388bab83d3285659400a570b43db6c",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.1.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "ca4323464ee7c887a989145a48abfc88baa176672924267de12237452ad779fd",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "706403b88eff3dd8de0a1f7fa188d5cc93b1e04c56fa3b50ee65394d6edac6ca",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.3.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "4865df0e731aa406103218cd8e2b58bd9a110c6789cad31cdd375d4d6d41e429",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.3.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "ea6709b4c69fc8c7c0ce60275ea552b6e75a3f43475f751cbf64c7141fe28440",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.4.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c73b75d8703bcef7c627278dbfadd1518f1ac8d19c14772337fab3e9a97872e2",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.4.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "1c0d03add3cddd691e4129a323896bb4004faefe803332e8a31d2f47fbe54ccc",
+          "identical": true
+        },
+        {
+          "key": "mid.1.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "eb74a5a5a99fce04f33385aa618ecbe65dbe6236d09608837b6a328ae9f97603",
+          "identical": true
+        },
+        {
+          "key": "mid.1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "d56255b54c850bcf8209efa93adc384599d65b5a983cde490b0fbdd4e71f5489",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.0.weight",
+          "shape": [
+            128,
+            384,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "285ddea76b44160043594bfeaef8e83e12e853dbce5dd07909060e73ac306d83",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.0.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e255a033bd02424ca966213a9a42fa6d1ff61ef4ebfa972a66ea8369cba8b0db",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.1.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "d503c04223a2af8b645974651c1cee08c5eac81aec46bf168b825ae8fa6cfcc2",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.1.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "154bac6fe5616fd3e5c0f005d1686b9cb713ffbcbb911f9e0352261ad8fd909c",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.3.weight",
+          "shape": [
+            128,
+            128,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "ffe643851fe0f9f670972e66302d896ac7b22849c5b118ba756fc9e32a5633fc",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.3.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "4dda40e0f951a881af22f54d08460ecc136931b8561b145c31a9d4560b19f798",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.4.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "316da8f79573cb20fd88a5edb9b0777abcecd5501172694dd0a1d951361caa32",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.4.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c8d0a6752d645f0d1ef89a271a0d3b6afd2d7fc89668012c643f95268f64e365",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.0.weight",
+          "shape": [
+            64,
+            192,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "f6bc8b39f40bb9730f8d929e298943c8b5dfad0a42186ebf75c63f6dc4406396",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b2bcb0e806c52bb71f01df3a284de967360107bedecbb10f998f5f3dca8658e3",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.1.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b062c6b088a503f8df30ed9a198673984d1ade5c4a04b80511aaed137e8354fa",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.1.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8c46d8b0ed4cf88f64db17ae03a95e835850d16dd4c990fd5da31083d0a8948a",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.3.weight",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8b899e89b6be5a4748c2518217ba25ab334c4ab01f035cd58500d2a6acf45e5e",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.3.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e1e2bac9b2acb572813ba3aa1ad5e7986ef5549a74dda83dc35c2c5ac406559b",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.4.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "dc0914f6553677d5895ba8b36e1ec1bb5b3298ca6f9a35256ae97bc24cd8f243",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.4.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "66167692826fdab84e27832477a5c1d16908daf413f0393c624825210f4e695d",
+          "identical": true
+        },
+        {
+          "key": "out.weight",
+          "shape": [
+            3,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "bf1b2923df82cdb068d41f3f7089f7ecb08012426e718c46df6ac273527398ff",
+          "identical": true
+        },
+        {
+          "key": "out.bias",
+          "shape": [
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "0946d5ac647b8b48f323b48785af1e532d6d3636ccd361996de2362ffaffc4ee",
+          "identical": true
+        },
+        {
+          "key": "gate.weight",
+          "shape": [
+            1,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b5396fbc78b54246881a5c1ddddb6662c622e8d30bad21a1dd711268b2100ed2",
+          "identical": true
+        },
+        {
+          "key": "gate.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b2b4a915a88c99dcd1e23638c5d277efac6c4cf62ca414d9bd4e8cb5c1b88f96",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.0.weight",
+          "shape": [
+            64,
+            68,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "2109cb01ded586d2f68c080cca555c7d905e4d516aa3bed781308f18a2a27c92",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "831400bed27f17053116855def43b4d6a98ef3f855c221c4b7e44245eeb36c43",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.2.weight",
+          "shape": [
+            1,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "3e943a74e96cc8a0fb0c4402bd1e8d315f438cba3f4a6f2b4e5cb6c5fce66502",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.2.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "7063cac0510723d6cbf18b15b4de816bcafe7c8aa588af30dd49563d2639c979",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.0.weight",
+          "shape": [
+            64,
+            76,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b4400bac9be4a46d19d343b69494f6d794e31ba85dc6f2231a43fb409e44ceb8",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "a594908713e132ebf156485d26f16ab9430c88f15311d062025344bfc219be13",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.2.weight",
+          "shape": [
+            2,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "78cd97120647e5cc1f88fb9ac00e6ce5a1e681bac631962e28f5513e0d7c5165",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.2.bias",
+          "shape": [
+            2
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "f230fad07e2564da8ec863cdc1abb46109c0b2cea24bd248e888c57de95a599d",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.0.weight",
+          "shape": [
+            64,
+            81,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "9e34f1bfb899e7336222f19234489e1c41a3ee5da8f7494558c1ec07cd1587dc",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8e7eaa462343698b14572731d3deead2a436c2a44e432186396f60fbfdd5be58",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.2.weight",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "28ab39e4984777a8ae93fe79af7954def6d4e2b01607323d0a2f1b85c2a9e3a3",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.2.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "10c1995e970f5e5c1225eccbc861ba2f7fa795e2009eff0e0007cafe54393cce",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.4.weight",
+          "shape": [
+            1,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e6a209b089ad0a207416843d530d33682e48afa30850ccc5fdbd8d7870a77f17",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.4.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c2364024d710c1b0682da15770ab8a9a5ee9d44e7db27c0a0f18ce2ee8b26598",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.0.weight",
+          "shape": [
+            64,
+            75
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "edd078446366b99db84a467e26c8c46c52b259d2847df614bb01a25ef8034ec7",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "7080d78c7bcf3a9ba3a2c3b16ed49ac0eb40ffc49d70f5032687284e7aa26931",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.2.weight",
+          "shape": [
+            1,
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "79f091c0e256de149803e05cd32d72b8945adcd5bef03b55822b8c3ffae3d7da",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.2.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "87114e82efd0f807c7f0ba9f6504323cc5bbeddbd817ab11af279d27c5972a31",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.0.weight",
+          "shape": [
+            32,
+            78,
+            1,
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c1895f3be97ea2a79fce46eb3e758bc21b7ba41b5c34def9b665119007ac99a8",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.0.bias",
+          "shape": [
+            32
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "4436b86e94aabe9fe62993fbd30f2d7c50886e7293fc124f7e716344eac4b259",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.2.weight",
+          "shape": [
+            7,
+            32,
+            1,
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8fcc50eea626380ac9d44ac91a2a3a08bc07171b48e5fc4850587c08c07b4cf0",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.2.bias",
+          "shape": [
+            7
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "94a1ebbad411571a4798cecb2a6acca06715deea089149f434e143ec09ab825e",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.0.weight",
+          "shape": [
+            32,
+            76,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "28b2021692d6986a618b15042a8d9c796e408c82830c34ac14f95427cff8e47f",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.0.bias",
+          "shape": [
+            32
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "5b3bd7c28295d1cbb1928f8c8fa8d0715a5df25c8a304c568070fb51bc0c8f1f",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.2.weight",
+          "shape": [
+            4,
+            32,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "7a53b5f10f75cb0925748d0ca8de4c91c0522b96468cd1be0a1da81289604a20",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.2.bias",
+          "shape": [
+            4
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "48ef29327e08f3ea1423544c5240119ae62456c198980aa0c27436d4de7cb2cf",
+          "identical": true
+        }
+      ]
+    },
+    {
+      "checkpoint": "rac_random_init_seed20260627.pth",
+      "source_file_sha256": "29d61cc4d278fdb79decd55212ed58ba8304af4f7bde20eae6816af696fdaa1e",
+      "clean_file_sha256": "da2c89eb564ce1ffdbaa97a45105bea49c6dbd83ef5bfb5e52ce7cf31d743f7f",
+      "source_bytes": 15488115,
+      "clean_bytes": 15490177,
+      "source_top_level_fields": [
+        "args",
+        "base_args",
+        "epoch",
+        "model",
+        "note",
+        "params",
+        "refiner_args",
+        "seed"
+      ],
+      "clean_top_level_fields": [
+        "architecture",
+        "state_dict"
+      ],
+      "removed_top_level_fields": [
+        "args",
+        "base_args",
+        "epoch",
+        "model",
+        "note",
+        "params",
+        "refiner_args",
+        "seed"
+      ],
+      "architecture": {
+        "width": 64,
+        "residual_scale": 0.3,
+        "tail_local_router_scale": 0.45,
+        "degradation_controller_scale": 0.1,
+        "degradation_gate_scale": 0.2,
+        "degradation_gain_scale": 0.1,
+        "degradation_bias_scale": 0.04,
+        "degradation_sat_scale": 0.12,
+        "local_chroma_scale": 0.12,
+        "local_chroma_edge_suppress": 0.8,
+        "raw_fallback_scale": 0.45,
+        "raw_fallback_delta_scale": 1.0,
+        "raw_fallback_tail_scale": 0.35,
+        "raw_fallback_edge_scale": 0.2,
+        "raw_global_fallback_scale": 0.35
+      },
+      "state_tensor_count": 80,
+      "all_keys_shapes_dtypes_and_tensor_hashes_identical": true,
+      "tensors": [
+        {
+          "key": "enc1.net.0.weight",
+          "shape": [
+            64,
+            15,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "21654af05702965670d1c94e732108d9bcda163fb1333ad0af5420f8f61083a3",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "cd503a52c43439f17f49073d83b61cc68e3eb82f5002b35c16ead622dd7a9f27",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.1.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "6331a22ce634e1c88568d57b5abec78e477c4b13c28a53c2fb516606e93b7444",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.1.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8374265daa93ee8694047a58b8cea0f85d08b6bfa1474f7ac62ffa1281bdc20a",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.3.weight",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e94d7c234171fc8b6e92fdde5a5f4c0555af3456d6eb0e86ed9815285664521d",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.3.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "29f678c3f1b1040c1a4900f36d0aff8ddeffaee293fb906a9ae4bb0d12ac6324",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.4.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "6331a22ce634e1c88568d57b5abec78e477c4b13c28a53c2fb516606e93b7444",
+          "identical": true
+        },
+        {
+          "key": "enc1.net.4.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8374265daa93ee8694047a58b8cea0f85d08b6bfa1474f7ac62ffa1281bdc20a",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.0.weight",
+          "shape": [
+            128,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "ba7e30d8547f2df7edd09618dec03f9e92d4eaab13861e9ec565d483d7bbbd8e",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.0.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "da6c968307006dceecf1670a0d65851d8845c6487bab483dfdd42773db94327b",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.1.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c7bc274fbd35d1ade987f30dbaf000562d9e43aac12ab3a47ec87bf6f580be6a",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.1.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "9c6fb77a4fec3e23f5a6cc1ea01e359f0598aaea7abb7934e1f4f059ecd45752",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.3.weight",
+          "shape": [
+            128,
+            128,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "d2f867d787a8f1d6335342f321bdd6a27d4e6f08fa8e7847b5323b5194f412e7",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.3.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "770fb278d5b8694b290a9ef32a7f3583c6a5ffc6397995513dd65d8cc2a78550",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.4.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c7bc274fbd35d1ade987f30dbaf000562d9e43aac12ab3a47ec87bf6f580be6a",
+          "identical": true
+        },
+        {
+          "key": "enc2.net.4.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "9c6fb77a4fec3e23f5a6cc1ea01e359f0598aaea7abb7934e1f4f059ecd45752",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.0.weight",
+          "shape": [
+            256,
+            128,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "05a0205eaeeaab4ffcdea193f5dd8757aed27d84474d520b5317c5285187c210",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.0.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "d115442668b6939399c2e5207caab50f12cef648e7100e624e09ef077a3bb9fe",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.1.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "16a6d9baa57986cdb60c2fada5add00df6c6eae0d22367fa2e79ffa8dde3d627",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "49186ffeeeeb986952d21ea05781204ca6b3f7500ff903b16e651b97d4fb7fbc",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.3.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "f6acca80757e7efb9fc1f376dd402447aef9abf754b32b92cf7955bc5d45aeef",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.3.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "096ea139d9c0929e7dc2ae1b4cba5b83b5b37eab9345fc1f9e67d7e83d3e8813",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.4.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "16a6d9baa57986cdb60c2fada5add00df6c6eae0d22367fa2e79ffa8dde3d627",
+          "identical": true
+        },
+        {
+          "key": "enc3.net.4.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "49186ffeeeeb986952d21ea05781204ca6b3f7500ff903b16e651b97d4fb7fbc",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.0.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c1e98675b8ca9471a7f25be082ad252af297ac83e15483f879af5f5e643a389c",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.0.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "ee3a157e570364ef7d676d7b863ea2b4ae0691071f708f97032ca348739f9283",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.1.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "16a6d9baa57986cdb60c2fada5add00df6c6eae0d22367fa2e79ffa8dde3d627",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "49186ffeeeeb986952d21ea05781204ca6b3f7500ff903b16e651b97d4fb7fbc",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.3.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b35b46ea503faefb2bd0dc9945e6cce64e39a712251390abeed0b2d0d5b678d2",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.3.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "1b3995cd0d31a85f6dbb66b245365777171884589d8bdfecef91695acec35b6d",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.4.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "16a6d9baa57986cdb60c2fada5add00df6c6eae0d22367fa2e79ffa8dde3d627",
+          "identical": true
+        },
+        {
+          "key": "mid.0.net.4.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "49186ffeeeeb986952d21ea05781204ca6b3f7500ff903b16e651b97d4fb7fbc",
+          "identical": true
+        },
+        {
+          "key": "mid.1.weight",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "41ae64375b281359c618125da672fe2cdb1c2c05a1f79a9f9452f436e542d1ae",
+          "identical": true
+        },
+        {
+          "key": "mid.1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "f6d6298fbdb19bec85d6425963cb403f8fe8c7c9211f93623a1d439efa23cd70",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.0.weight",
+          "shape": [
+            128,
+            384,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "26c9df99bbf71826cc3c6ed04fb8002132945c527cf984a6f628fad2f5fffe67",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.0.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "1143a76468d0f810c7781968ae239734e9ae5783d55701cc27a41a07b274f058",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.1.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c7bc274fbd35d1ade987f30dbaf000562d9e43aac12ab3a47ec87bf6f580be6a",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.1.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "9c6fb77a4fec3e23f5a6cc1ea01e359f0598aaea7abb7934e1f4f059ecd45752",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.3.weight",
+          "shape": [
+            128,
+            128,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "5afadee0f618312b6247fd45e88bc0da2e8f80a4ced23eca7cd97da2486a653e",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.3.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "1d761bb9877659fae2089e1363b59e07de1bf1b840927793128802746209e57a",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.4.weight",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c7bc274fbd35d1ade987f30dbaf000562d9e43aac12ab3a47ec87bf6f580be6a",
+          "identical": true
+        },
+        {
+          "key": "dec2.net.4.bias",
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "9c6fb77a4fec3e23f5a6cc1ea01e359f0598aaea7abb7934e1f4f059ecd45752",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.0.weight",
+          "shape": [
+            64,
+            192,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "35901c43c71aee08d0f02defce6f307d77cf08874f9b16af8f0da4c134b3d5e9",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8ddc5b625b886e7d5e808c52d999fbfedf480114d18be3241821a7b307b688f7",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.1.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "6331a22ce634e1c88568d57b5abec78e477c4b13c28a53c2fb516606e93b7444",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.1.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8374265daa93ee8694047a58b8cea0f85d08b6bfa1474f7ac62ffa1281bdc20a",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.3.weight",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "2aaaae7d0871b35980d9ee226434750eeb38d76fcdc99a92a57d3897b2cc4f70",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.3.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "39603e464e3e424214e91d92af2c1ace6ea4f7602047adbc5d0c5429b5daf3d0",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.4.weight",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "6331a22ce634e1c88568d57b5abec78e477c4b13c28a53c2fb516606e93b7444",
+          "identical": true
+        },
+        {
+          "key": "dec1.net.4.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8374265daa93ee8694047a58b8cea0f85d08b6bfa1474f7ac62ffa1281bdc20a",
+          "identical": true
+        },
+        {
+          "key": "out.weight",
+          "shape": [
+            3,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b8f701deff3a2b3fac2b03fa2d551e472a86736c3ef89fb84b212f8d5ccb461c",
+          "identical": true
+        },
+        {
+          "key": "out.bias",
+          "shape": [
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "2ec397f5ac1b2be3f4f2d42abefbbd025a24c5c2862cd3f30f89b73ad4b17cd4",
+          "identical": true
+        },
+        {
+          "key": "gate.weight",
+          "shape": [
+            1,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "15f1e2510cbe2f53ebbab9994902a73a534d873c6c2077b890631a4faefee875",
+          "identical": true
+        },
+        {
+          "key": "gate.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c359a29d15d431657f050504a862dac0793c26359920742cc1dd197f426fdd0a",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.0.weight",
+          "shape": [
+            64,
+            68,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "23e835c5488926e1a9196046c1853e73d983d44c3d1a0a199e53188d9cb723fc",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8fcf3c672d93b5b472866ced1ac0ddf5d6a93f6507c1e80325cdb8a3a3cd207c",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.2.weight",
+          "shape": [
+            1,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "15f1e2510cbe2f53ebbab9994902a73a534d873c6c2077b890631a4faefee875",
+          "identical": true
+        },
+        {
+          "key": "tail_local_router.2.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e92ea5f519925049df72a219170383351f4c7d30076e6715740b3556cfca2ad6",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.0.weight",
+          "shape": [
+            64,
+            76,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "fe05d42fb11ad58abde9e67e5bd7e964d26903af183a9cb8a307c649544fcc1f",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b305e6fa414fa80a01a86a95484d8214c28953c93118aa5f575ebd9f71c9a047",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.2.weight",
+          "shape": [
+            2,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "f741d136d0ac638230908bdf70a7436e94c62add8e352e488f0b15bbd41a7dcc",
+          "identical": true
+        },
+        {
+          "key": "degradation_controller.2.bias",
+          "shape": [
+            2
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c8b5dadebe929991c0b3c09e20c9aa0a285a0a4cea6bd03b56ae8934644d9048",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.0.weight",
+          "shape": [
+            64,
+            81,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "2c3bc048664784b3a88d9ac24f6608261b333dd18c53b53955f2708551f6768d",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "9c688a685777b71edc321a5fc1ff19ddbb03ec8909b46eae220fa057a5c0a9e0",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.2.weight",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "f7c2f948fd0a145acb943f3dab279829c496b3bb50eac83aded6929602ef64de",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.2.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "a271e2380e69f7b5457c2b008f3f00ab140e66774ef7bdca0c77baddb9ef34da",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.4.weight",
+          "shape": [
+            1,
+            64,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "15f1e2510cbe2f53ebbab9994902a73a534d873c6c2077b890631a4faefee875",
+          "identical": true
+        },
+        {
+          "key": "raw_fallback.4.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e92ea5f519925049df72a219170383351f4c7d30076e6715740b3556cfca2ad6",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.0.weight",
+          "shape": [
+            64,
+            75
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "88ecc40357fd3e3691c0d656ba3ffbcf81bf11613127f0159daa00db2188b110",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.0.bias",
+          "shape": [
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "89c312a3dc362695f389e95be46e2c42221d15932a20c557d7fdee11cf18d595",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.2.weight",
+          "shape": [
+            1,
+            64
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "e62a449320d4d9b2cd859dc130b8ca5c2b5f32c5579ead9c6973072a81700c9c",
+          "identical": true
+        },
+        {
+          "key": "raw_global_fallback.2.bias",
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "c6adc8563c967e2bc83ac28f5d662154c66e0741c029a6e2bb5e389356d19bd8",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.0.weight",
+          "shape": [
+            32,
+            78,
+            1,
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "287f8e731683d21c32ba648f67a8dee1e853748d56878132791ddfbca8ec7bf1",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.0.bias",
+          "shape": [
+            32
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "4402f13ec90b878784b645314d3da5e42056f05ee2a5670b1f76057f494b0c95",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.2.weight",
+          "shape": [
+            7,
+            32,
+            1,
+            1
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "4c0b60b9576124e63c86239061c93509c89275110dc3e29dc6718882b5c1d4d8",
+          "identical": true
+        },
+        {
+          "key": "degradation_color.2.bias",
+          "shape": [
+            7
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "b7bbdcd1227add942f8c402485c20c28158453d8e37a674c2f30d40c96427588",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.0.weight",
+          "shape": [
+            32,
+            76,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "027e576ceefc5cbde396bdcd31fe9929d6f3de37b00239ff5aa00e2b5d06b9af",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.0.bias",
+          "shape": [
+            32
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "60fbb62d9695179115a7e8e2638b352d1e519dedfae45415d4f760316e5f6e06",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.2.weight",
+          "shape": [
+            4,
+            32,
+            3,
+            3
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "30bd690dbeb259cd0ceae8b89cafbe927fc0fd278c5cd038b2aaa92dc4b26302",
+          "identical": true
+        },
+        {
+          "key": "local_chroma.2.bias",
+          "shape": [
+            4
+          ],
+          "dtype": "torch.float32",
+          "tensor_sha256": "8e8be4ac1a66090f478ee7095672ef16bc09b6b0cc677bfbf173d27ef7f841cf",
+          "identical": true
+        }
+      ]
+    }
+  ]
+}

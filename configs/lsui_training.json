@@ -1,0 +1,17 @@
+{
+  "dataset": "LSUI",
+  "train_unique_images": 3879,
+  "training_side_monitor_unique_images": 600,
+  "test_split": "Official Test400",
+  "test_used_for_training_or_selection": false,
+  "seed": 20260627,
+  "input_size": 256,
+  "resize": "torch_bilinear_align_corners_false",
+  "epochs": 120,
+  "batch_size": 4,
+  "optimizer": "AdamW",
+  "checkpoint_score": "PSNR + 25 * RGB_SSIM",
+  "weighted_epoch_multiplier": 1.10,
+  "weight_clip": [1.0, 5.2],
+  "schedule_csv": "../training/lsui/randominit_fulltrain3879_val600learn_v2_e120_schedule_20260627.csv"
+}

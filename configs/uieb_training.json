@@ -1,0 +1,27 @@
+{
+  "dataset": "UIEB",
+  "train_unique_images": 800,
+  "weighted_training_list_entries": 1919,
+  "training_side_monitor_unique_images": 204,
+  "weighted_monitor_list_entries": 380,
+  "test_split": "BEM Test90",
+  "test_used_for_training_or_selection": false,
+  "seed": 20260627,
+  "input_size": 256,
+  "resize": "PIL_bicubic",
+  "epochs": 28,
+  "batch_size": 2,
+  "evaluation_batch_size": 4,
+  "optimizer": "AdamW",
+  "learning_rate_schedule": {
+    "1": 0.00005,
+    "9": 0.00003,
+    "17": 0.00001,
+    "25": 0.000005
+  },
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "amp": true,
+  "horizontal_flip_probability": 0.5,
+  "checkpoint_score": "training_side_monitor_PSNR"
+}

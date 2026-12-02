@@ -1,0 +1,9 @@
+numpy==1.26.4
+opencv-python==5.0.0.93
+Pillow==11.0.0
+torch==2.7.1+cu126
+torchvision==0.22.1+cu126
+pytorch-msssim==1.0.0
+lpips==0.1.4
+scikit-image==0.26.0
+scipy==1.11.4
