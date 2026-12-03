@@ -1,6 +1,20 @@
-# Anonymous RAC Code and Data Supplement
+# RAC: Risk-Aware Control for Reliable Underwater Image Enhancement
 
-This archive accompanies the anonymous AAAI-27 submission **"Enhance What You Can Trust: Risk-Aware Control for Reliable Underwater Image Enhancement."** The method name is **RAC**. The fixed final statistical calibration is an implementation component of RAC, not a separate model name.
+Official code and reproducibility resources for **Risk-Aware Control (RAC)**, a
+backbone-agnostic controller for underwater image enhancement. RAC determines
+how much of a base enhancement to accept, where, and at what scale, rather than
+applying an unconditional correction at every pixel.
+
+The repository includes the reference network, trained checkpoints, inference
+and evaluation tools, training configuration, and machine-readable result
+records.
+
+> **Release scope.** The two trained result checkpoints are distributed through
+> GitHub Releases. Training code and reference commands are included for
+> transparency, but the fixed random-initialization checkpoint and the
+> independent-seed trained checkpoints are not distributed. This repository
+> therefore targets reproduction of the reported test scores rather than exact
+> from-scratch retraining.
 
 ## Repository contents
 
@@ -10,8 +24,6 @@ This archive accompanies the anonymous AAAI-27 submission **"Enhance What You Ca
 - `scripts/infer_rac.py`: one-output-per-input inference; the reported final calibration is enabled by default.
 - `scripts/smoke_test.py`: safe loading, strict state matching, parameter-count,
   and finite-forward checks for the two primary result checkpoints.
-- `scripts/build_release_zip.py`: deterministic ZIP builder using POSIX member
-  names.
 - `evaluation/evaluate_rac.py`: PSNR, SSIM, LPIPS, UCIQE, and UIQM evaluation.
 - `training/`: exact reference trainers, fixed sampling lists, and the LSUI schedule.
 - `configs/`: machine-readable training and evaluation boundaries.
@@ -30,7 +42,7 @@ Public datasets, reference images, and third-party baseline outputs are not
 redistributed. Users must obtain them from their respective public sources and
 place them under the canonical `DATA_ROOT` layout below.
 
-## Checkpoint downloads
+## Quick start: checkpoints
 
 The checkpoints are distributed as GitHub Release assets rather than tracked
 Git files. Download the assets and place them in `checkpoints/`.
@@ -43,25 +55,19 @@ checkpoints/
   rac_uieb_test90.pth
 ```
 
-Independent-seed trained checkpoints and the random-initialization checkpoint
-are not distributed in this release. Their aggregate results remain available
-under `results/seed_stability/`.
-
 ## Environment and smoke test
 
-The exact environment measured during release validation is recorded in
-`ENVIRONMENT_TESTED.md`; `requirements_minimal.txt` contains those measured
-package versions, not claimed compatibility ranges. The recorded PyTorch build
-uses CUDA 12.6, so installation may require the corresponding official PyTorch
-wheel index.
+Validated versions and hardware are listed in `ENVIRONMENT_TESTED.md`. For the
+tested CUDA 12.6 build, install the PyTorch wheels first:
 
 ```bash
+python -m pip install torch==2.7.1+cu126 torchvision==0.22.1+cu126 \
+  --index-url https://download.pytorch.org/whl/cu126
 python -m pip install -r requirements_minimal.txt
 python scripts/smoke_test.py
 ```
 
-After downloading the two primary checkpoint assets into `checkpoints/`,
-the smoke test deserializes them with
+The smoke test deserializes the two primary checkpoints with
 `torch.load(..., weights_only=True)`, strictly loads every state dictionary, and
 verifies 3,865,908 parameters, 80 state tensors, and a finite forward pass.
 
@@ -83,7 +89,7 @@ recorded in `CHECKPOINT_CLEANING_AUDIT.json`.
 
 ## Dataset layout
 
-Prepare public datasets outside this archive using this single canonical
+Prepare public datasets outside this repository using this single canonical
 layout:
 
 ```text
@@ -158,9 +164,7 @@ The evaluator writes `<output>.per_image.csv` and `<output>.summary.json`. Forma
 
 ## Per-image statistical evidence
 
-The Technical Supplement reports paired per-image gains rather than estimating
-uncertainty from rounded table means. The corresponding machine-readable files
-are:
+Machine-readable per-image statistics are provided in `results/`:
 
 - `results/lsui_rac_vs_ssuie_per_image.csv` (400 paired images);
 - `results/uieb_rac_vs_bemmc_per_image.csv` (90 paired images);
@@ -172,8 +176,7 @@ are:
 - `results/statistical_evidence_summary.json` and `.csv` (mean gain, median,
   quartiles, win count, and percentile-bootstrap 95% confidence interval);
 - `results/rac_uieb_test90_per_image.csv`, `rac_c60_per_image.csv`, and
-  `rac_u45_per_image.csv` (complete RAC records omitted from the earlier
-  archive).
+  `rac_u45_per_image.csv` (complete RAC records).
 
 `evaluation/build_statistical_evidence.py` fixes the bootstrap seed to
 `20260725` and uses 20,000 paired resamples. Positive oriented gains always
@@ -203,3 +206,16 @@ python evaluation/build_statistical_evidence.py \
 - Every reported test image receives exactly one deterministic output.
 
 Exact commands are provided in `TRAINING_COMMANDS.md`.
+
+## Citation
+
+If you use RAC in your research, please cite:
+
+```bibtex
+@misc{rac2027trust,
+  title={{Enhance What You Can Trust: Risk-Aware Control for Reliable Underwater Image Enhancement}},
+  author={{Anonymous Authors}},
+  year={2027},
+  url={https://github.com/xiaomi6789/RAC}
+}
+```
