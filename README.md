@@ -1,4 +1,4 @@
-# RAC: Risk-Aware Control for Reliable Underwater Image Enhancement
+# RAC: Risk-Aware Control for Reliable Underwater Image Enhancement（AAAI2027）
 
 Official code and reproducibility resources for **Risk-Aware Control (RAC)**, a
 backbone-agnostic controller for underwater image enhancement. RAC determines
@@ -212,10 +212,10 @@ Exact commands are provided in `TRAINING_COMMANDS.md`.
 If you use RAC in your research, please cite:
 
 ```bibtex
-@inproceedings{cao2027rac,
+@inproceedings{RAC,
   title={Enhance What You Can Trust: Risk-Aware Control for Reliable Underwater Image Enhancement},
   author={Cao, Yue and Mi, Baochao and Zhang, Liguo and Li, Sizhao and Zhang, Yu and Zhou, Wei and Chen, Zhenghao},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  booktitle={AAAI Conference on Artificial Intelligence(AAAI)},
   year={2027},
   url={https://github.com/xiaomi6789/RAC}
 }
